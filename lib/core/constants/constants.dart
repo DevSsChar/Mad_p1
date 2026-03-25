@@ -5,13 +5,13 @@ class AppConstants {
 }
 
 class AppColors {
-  static const primary = 0xFF6200EE;
-  static const secondary = 0xFF03DAC6;
-  static const background = 0xFFF5F5F5;
+  static const primary = 0xFF007AFF; // Apple-like blue
+  static const secondary = 0xFF5AC8FA;
+  static const background = 0xFFF2F2F7; // Apple grey background
   static const surface = 0xFFFFFFFF;
-  static const error = 0xFFB00020;
-  static const text = 0xFF000000;
-  static const textLight = 0xFF757575;
+  static const error = 0xFFFF3B30; // Apple red
+  static const text = 0xFF1C1C1E;
+  static const textLight = 0xFF8E8E93;
 
   // Convert hex to Color object
   static const Color primaryColor = Color(primary);
@@ -34,6 +34,7 @@ class AppSizes {
   static const r8 = 8.0;
   static const r12 = 12.0;
   static const r16 = 16.0;
+  static const r24 = 24.0; // Added for larger rounded corners
 
   static const iconSmall = 20.0;
   static const iconMedium = 24.0;
@@ -51,26 +52,30 @@ class AppStrings {
 
 class AppTextStyles {
   static const TextStyle heading1 = TextStyle(
-    fontSize: 24.0,
-    fontWeight: FontWeight.bold,
+    fontSize: 28.0,
+    fontWeight: FontWeight.w700,
+    letterSpacing: -0.5,
     color: AppColors.textColor,
   );
 
   static const TextStyle heading2 = TextStyle(
-    fontSize: 20.0,
+    fontSize: 22.0,
     fontWeight: FontWeight.w600,
+    letterSpacing: -0.3,
     color: AppColors.textColor,
   );
 
   static const TextStyle body = TextStyle(
-    fontSize: 16.0,
-    fontWeight: FontWeight.normal,
+    fontSize: 17.0,
+    fontWeight: FontWeight.w400,
+    letterSpacing: -0.2,
     color: AppColors.textColor,
   );
 
   static const TextStyle bodyLight = TextStyle(
-    fontSize: 14.0,
-    fontWeight: FontWeight.normal,
+    fontSize: 15.0,
+    fontWeight: FontWeight.w400,
+    letterSpacing: -0.1,
     color: AppColors.textLightColor,
   );
 }

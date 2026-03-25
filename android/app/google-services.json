@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "839985726345",
+    "firebase_url": "https://taskflow-voice-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "taskflow-voice",
+    "storage_bucket": "taskflow-voice.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:839985726345:android:eedb8e7a9f3771668d1758",
+        "android_client_info": {
+          "package_name": "com.example.task_flow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnVFMNH00V59-ffRREKeywGQtr--O3iJg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

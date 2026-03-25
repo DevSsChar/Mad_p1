@@ -14,26 +14,25 @@ class AppTheme {
     scaffoldBackgroundColor: AppColors.backgroundColor,
     useMaterial3: true,
     appBarTheme: const AppBarTheme(
-      backgroundColor: AppColors.primaryColor,
-      foregroundColor: AppColors.surfaceColor,
+      backgroundColor: AppColors.backgroundColor, // Flat structure
+      foregroundColor: AppColors.textColor,
       elevation: 0,
       centerTitle: true,
+      scrolledUnderElevation: 0,
     ),
-    cardTheme: CardTheme(
+    cardTheme: CardThemeData(
       color: AppColors.surfaceColor,
-      elevation: 2,
+      elevation: 0,
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(AppSizes.r12),
+        borderRadius: BorderRadius.circular(AppSizes.r16),
       ),
-      margin: const EdgeInsets.symmetric(
-        vertical: AppSizes.p8,
-        horizontal: AppSizes.p16,
-      ),
+      margin: const EdgeInsets.symmetric(vertical: AppSizes.p8, horizontal: 0),
     ),
     floatingActionButtonTheme: const FloatingActionButtonThemeData(
       backgroundColor: AppColors.primaryColor,
       foregroundColor: AppColors.surfaceColor,
-      elevation: 4,
+      elevation: 2,
+      shape: CircleBorder(),
     ),
     textTheme: const TextTheme(
       headlineMedium: AppTextStyles.heading1,
