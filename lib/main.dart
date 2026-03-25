@@ -1,8 +1,14 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'core/theme/theme.dart';
+import 'screens/home/home_screen.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(
+    const ProviderScope(
+      child: MyApp(),
+    ),
+  );
 }
 
 class MyApp extends StatelessWidget {
@@ -13,11 +19,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: 'TaskFlow Voice',
       theme: AppTheme.light,
-      home: const Scaffold(
-        body: Center(
-          child: Text('TaskFlow'),
-        ),
-      ),
+      home: const HomeScreen(),
     );
   }
 }
